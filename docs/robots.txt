@@ -1,0 +1,3 @@
+# Crawling stays allowed so that crawlers can read the noindex rule on each page.
+User-agent: *
+Disallow:
